@@ -1,0 +1,501 @@
+text,stress_level,timestamp,user_id
+"I'm so overwhelmed with work, I can't sleep at night",2,01-01-2024,user_0
+"Everything feels like too much, I'm constantly anxious",2,02-01-2024,user_1
+I feel burned out and exhausted all the time,2,03-01-2024,user_2
+"I can't concentrate, my mind is racing with worries",2,04-01-2024,user_3
+I feel like I'm drowning in responsibilities,2,05-01-2024,user_4
+I'm so stressed I can't even think straight,2,06-01-2024,user_5
+I feel like I'm on the verge of a breakdown,2,07-01-2024,user_6
+I'm constantly worried about everything,2,08-01-2024,user_7
+I feel like I'm failing at everything,2,09-01-2024,user_8
+I'm so tired but I can't relax,2,10-01-2024,user_9
+I'm struggling with anxiety and panic attacks,2,11-01-2024,user_0
+I feel like I'm losing control of my life,2,12-01-2024,user_1
+I'm so stressed I can't eat or sleep properly,2,13-01-2024,user_2
+I feel hopeless and don't know what to do,2,14-01-2024,user_3
+I'm constantly worried about my health,2,15-01-2024,user_4
+"Work has been challenging lately, but I'm managing",1,16-01-2024,user_5
+I feel a bit overwhelmed but I'll get through it,1,17-01-2024,user_6
+Some days are harder than others,1,18-01-2024,user_7
+I'm feeling a bit stressed but it's manageable,1,19-01-2024,user_8
+I have some concerns but I'm coping,1,20-01-2024,user_9
+I feel pressure but I can handle it,1,21-01-2024,user_0
+I'm a bit worried about the future,1,22-01-2024,user_1
+I feel some tension but it's not too bad,1,23-01-2024,user_2
+I have some stress but I'm dealing with it,1,24-01-2024,user_3
+I feel a bit anxious but I'm okay,1,25-01-2024,user_4
+I'm feeling a bit tired but generally okay,1,26-01-2024,user_5
+I have some work stress but I'm handling it,1,27-01-2024,user_6
+I feel a bit anxious about the presentation,1,28-01-2024,user_7
+I'm concerned about the project deadline,1,29-01-2024,user_8
+I feel some pressure but I'm managing,1,30-01-2024,user_9
+I'm feeling good and positive about things,0,31-01-2024,user_0
+Life is going well and I'm happy,0,01-02-2024,user_1
+I feel calm and relaxed today,0,02-02-2024,user_2
+I'm in a good mood and feeling optimistic,0,03-02-2024,user_3
+Everything seems to be working out fine,0,04-02-2024,user_4
+I feel peaceful and content,0,05-02-2024,user_5
+I'm feeling great and motivated,0,06-02-2024,user_6
+I have a positive outlook on life,0,07-02-2024,user_7
+I feel balanced and healthy,0,08-02-2024,user_8
+I'm feeling confident and secure,0,09-02-2024,user_9
+I'm feeling wonderful and full of energy,0,10-02-2024,user_0
+I'm so happy and grateful for everything,0,11-02-2024,user_1
+I feel amazing and ready to take on anything,0,12-02-2024,user_2
+I'm feeling confident and successful,0,13-02-2024,user_3
+I feel peaceful and satisfied with life,0,14-02-2024,user_4
+Deadlines are close but I think I can make it,1,01-03-2024 00:00,user_21
+I’m relaxed and stress-free,0,02-03-2024 00:00,user_23
+I feel relaxed and in control,0,03-03-2024 00:00,user_36
+I’m relaxed and stress-free,0,04-03-2024 00:00,user_22
+I feel relaxed and in control,0,05-03-2024 00:00,user_44
+Everything feels overwhelming and I'm anxious,2,06-03-2024 00:00,user_21
+I'm managing a fair amount of stress,1,07-03-2024 00:00,user_22
+Everything is under control,0,08-03-2024 00:00,user_49
+I'm managing a fair amount of stress,1,09-03-2024 00:00,user_28
+I can't sleep because of constant stress,2,10-03-2024 00:00,user_44
+I get tired sometimes but I'm okay,1,11-03-2024 00:00,user_3
+I feel exhausted and drained all day,2,12-03-2024 00:00,user_21
+I feel a little bit stressed but still managing,1,13-03-2024 00:00,user_4
+Everything feels overwhelming and I'm anxious,2,14-03-2024 00:00,user_9
+Everything is peaceful and balanced,0,15-03-2024 00:00,user_20
+My mood is great and I’m content,0,16-03-2024 00:00,user_44
+I'm handling tasks okay but it's challenging,1,17-03-2024 00:00,user_14
+I feel a little bit stressed but still managing,1,18-03-2024 00:00,user_40
+I'm extremely stressed about deadlines,2,19-03-2024 00:00,user_42
+I feel a little bit stressed but still managing,1,20-03-2024 00:00,user_26
+I'm managing a fair amount of stress,1,21-03-2024 00:00,user_36
+Deadlines are close but I think I can make it,1,22-03-2024 00:00,user_14
+Everything is under control,0,23-03-2024 00:00,user_40
+Everything feels overwhelming and I'm anxious,2,24-03-2024 00:00,user_47
+I'm feeling completely burned out,2,25-03-2024 00:00,user_25
+Everything is under control,0,26-03-2024 00:00,user_29
+I'm under too much pressure lately,2,27-03-2024 00:00,user_25
+Everything seems to be falling apart,2,28-03-2024 00:00,user_1
+I feel relaxed and in control,0,29-03-2024 00:00,user_11
+I feel relaxed and in control,0,30-03-2024 00:00,user_35
+I feel like I'm about to break down,2,31-03-2024 00:00,user_42
+I get tired sometimes but I'm okay,1,01-04-2024 00:00,user_28
+Everything seems to be falling apart,2,02-04-2024 00:00,user_12
+I'm slightly worried about performance,1,03-04-2024 00:00,user_23
+I can manage stress most of the time,1,04-04-2024 00:00,user_35
+I feel a bit anxious about work but not too bad,1,05-04-2024 00:00,user_27
+I'm handling tasks okay but it's challenging,1,06-04-2024 00:00,user_37
+I can't sleep because of constant stress,2,07-04-2024 00:00,user_1
+I feel exhausted and drained all day,2,08-04-2024 00:00,user_14
+I get tired sometimes but I'm okay,1,09-04-2024 00:00,user_15
+I'm managing a fair amount of stress,1,10-04-2024 00:00,user_13
+My mood is great and I’m content,0,11-04-2024 00:00,user_49
+Life feels smooth and easygoing,0,12-04-2024 00:00,user_30
+My mood is great and I’m content,0,13-04-2024 00:00,user_45
+"Some days I feel under pressure, other days fine",1,14-04-2024 00:00,user_13
+I’m relaxed and stress-free,0,15-04-2024 00:00,user_22
+I'm feeling completely burned out,2,16-04-2024 00:00,user_45
+I’m positive and confident,0,17-04-2024 00:00,user_6
+"Some days I feel under pressure, other days fine",1,18-04-2024 00:00,user_30
+I'm feeling completely burned out,2,19-04-2024 00:00,user_28
+"Workload is moderate, but sometimes it feels tiring",1,20-04-2024 00:00,user_1
+Everything is under control,0,21-04-2024 00:00,user_13
+I feel exhausted and drained all day,2,22-04-2024 00:00,user_6
+I get tired sometimes but I'm okay,1,23-04-2024 00:00,user_37
+I'm feeling completely burned out,2,24-04-2024 00:00,user_44
+I feel energetic and joyful,0,25-04-2024 00:00,user_32
+I get tired sometimes but I'm okay,1,26-04-2024 00:00,user_49
+I'm in a good mental state,0,27-04-2024 00:00,user_12
+Everything is peaceful and balanced,0,28-04-2024 00:00,user_3
+I'm feeling calm and happy today,0,29-04-2024 00:00,user_17
+Everything is peaceful and balanced,0,30-04-2024 00:00,user_2
+I'm slightly worried about performance,1,01-05-2024 00:00,user_37
+"Workload is moderate, but sometimes it feels tiring",1,02-05-2024 00:00,user_19
+I feel like I'm about to break down,2,03-05-2024 00:00,user_44
+I feel a bit anxious about work but not too bad,1,04-05-2024 00:00,user_32
+I'm slightly worried about performance,1,05-05-2024 00:00,user_11
+"Workload is moderate, but sometimes it feels tiring",1,06-05-2024 00:00,user_38
+"Some days I feel under pressure, other days fine",1,07-05-2024 00:00,user_34
+"Workload is moderate, but sometimes it feels tiring",1,08-05-2024 00:00,user_9
+I feel energetic and joyful,0,09-05-2024 00:00,user_16
+Life feels smooth and easygoing,0,10-05-2024 00:00,user_36
+I’m relaxed and stress-free,0,11-05-2024 00:00,user_19
+I'm slightly worried about performance,1,12-05-2024 00:00,user_41
+I feel exhausted and drained all day,2,13-05-2024 00:00,user_18
+I can't focus because of anxiety,2,14-05-2024 00:00,user_25
+I'm in a good mental state,0,15-05-2024 00:00,user_35
+I'm in a good mental state,0,16-05-2024 00:00,user_48
+"Workload is moderate, but sometimes it feels tiring",1,17-05-2024 00:00,user_2
+I feel like I'm about to break down,2,18-05-2024 00:00,user_37
+I feel exhausted and drained all day,2,19-05-2024 00:00,user_9
+I’m relaxed and stress-free,0,20-05-2024 00:00,user_48
+My workload is unbearable,2,21-05-2024 00:00,user_24
+"Workload is moderate, but sometimes it feels tiring",1,22-05-2024 00:00,user_24
+I'm under too much pressure lately,2,23-05-2024 00:00,user_8
+Everything seems to be falling apart,2,24-05-2024 00:00,user_20
+I get tired sometimes but I'm okay,1,25-05-2024 00:00,user_35
+Everything feels overwhelming and I'm anxious,2,26-05-2024 00:00,user_46
+I feel a bit anxious about work but not too bad,1,27-05-2024 00:00,user_35
+I get tired sometimes but I'm okay,1,28-05-2024 00:00,user_36
+I'm under too much pressure lately,2,29-05-2024 00:00,user_14
+Life feels smooth and easygoing,0,30-05-2024 00:00,user_8
+I'm under too much pressure lately,2,31-05-2024 00:00,user_33
+I'm handling tasks okay but it's challenging,1,01-06-2024 00:00,user_22
+I feel energetic and joyful,0,02-06-2024 00:00,user_38
+I feel a bit anxious about work but not too bad,1,03-06-2024 00:00,user_8
+I feel a little bit stressed but still managing,1,04-06-2024 00:00,user_21
+"Workload is moderate, but sometimes it feels tiring",1,05-06-2024 00:00,user_5
+I’m relaxed and stress-free,0,06-06-2024 00:00,user_4
+I'm feeling calm and happy today,0,07-06-2024 00:00,user_17
+I feel like I'm about to break down,2,08-06-2024 00:00,user_6
+I get tired sometimes but I'm okay,1,09-06-2024 00:00,user_37
+I'm under too much pressure lately,2,10-06-2024 00:00,user_46
+I can't sleep because of constant stress,2,11-06-2024 00:00,user_33
+I’m positive and confident,0,12-06-2024 00:00,user_32
+I can't sleep because of constant stress,2,13-06-2024 00:00,user_18
+I feel a bit anxious about work but not too bad,1,14-06-2024 00:00,user_3
+Deadlines are close but I think I can make it,1,15-06-2024 00:00,user_32
+I feel exhausted and drained all day,2,16-06-2024 00:00,user_2
+I'm in a good mental state,0,17-06-2024 00:00,user_2
+I feel relaxed and in control,0,18-06-2024 00:00,user_33
+I feel energetic and joyful,0,19-06-2024 00:00,user_48
+I'm managing a fair amount of stress,1,20-06-2024 00:00,user_26
+I can't focus because of anxiety,2,21-06-2024 00:00,user_24
+I'm feeling completely burned out,2,22-06-2024 00:00,user_7
+"Some days I feel under pressure, other days fine",1,23-06-2024 00:00,user_1
+I’m relaxed and stress-free,0,24-06-2024 00:00,user_23
+Everything is peaceful and balanced,0,25-06-2024 00:00,user_2
+I feel a bit anxious about work but not too bad,1,26-06-2024 00:00,user_25
+I feel energetic and joyful,0,27-06-2024 00:00,user_22
+I'm in a good mental state,0,28-06-2024 00:00,user_6
+I’m positive and confident,0,29-06-2024 00:00,user_33
+I feel like I'm about to break down,2,30-06-2024 00:00,user_39
+Life feels smooth and easygoing,0,01-07-2024 00:00,user_30
+I'm slightly worried about performance,1,02-07-2024 00:00,user_40
+Everything feels overwhelming and I'm anxious,2,03-07-2024 00:00,user_42
+I'm feeling calm and happy today,0,04-07-2024 00:00,user_19
+I'm slightly worried about performance,1,05-07-2024 00:00,user_26
+I’m positive and confident,0,06-07-2024 00:00,user_23
+I can manage stress most of the time,1,07-07-2024 00:00,user_1
+I'm feeling calm and happy today,0,08-07-2024 00:00,user_47
+I feel energetic and joyful,0,09-07-2024 00:00,user_48
+I’m positive and confident,0,10-07-2024 00:00,user_1
+I feel exhausted and drained all day,2,11-07-2024 00:00,user_5
+I'm slightly worried about performance,1,12-07-2024 00:00,user_3
+I’m relaxed and stress-free,0,13-07-2024 00:00,user_37
+I’m positive and confident,0,14-07-2024 00:00,user_47
+Life feels smooth and easygoing,0,15-07-2024 00:00,user_5
+I'm managing a fair amount of stress,1,16-07-2024 00:00,user_26
+I'm slightly worried about performance,1,17-07-2024 00:00,user_36
+I’m positive and confident,0,18-07-2024 00:00,user_23
+I feel energetic and joyful,0,19-07-2024 00:00,user_5
+My workload is unbearable,2,20-07-2024 00:00,user_31
+I’m relaxed and stress-free,0,21-07-2024 00:00,user_32
+I feel like I'm about to break down,2,22-07-2024 00:00,user_45
+I feel relaxed and in control,0,23-07-2024 00:00,user_16
+"Workload is moderate, but sometimes it feels tiring",1,24-07-2024 00:00,user_28
+"Some days I feel under pressure, other days fine",1,25-07-2024 00:00,user_24
+I can't sleep because of constant stress,2,26-07-2024 00:00,user_33
+I'm handling tasks okay but it's challenging,1,27-07-2024 00:00,user_43
+I can't sleep because of constant stress,2,28-07-2024 00:00,user_1
+I'm feeling completely burned out,2,29-07-2024 00:00,user_43
+Everything is peaceful and balanced,0,30-07-2024 00:00,user_35
+I'm managing a fair amount of stress,1,31-07-2024 00:00,user_8
+I'm managing a fair amount of stress,1,01-08-2024 00:00,user_26
+I'm handling tasks okay but it's challenging,1,02-08-2024 00:00,user_41
+I'm managing a fair amount of stress,1,03-08-2024 00:00,user_45
+Everything seems to be falling apart,2,04-08-2024 00:00,user_36
+I get tired sometimes but I'm okay,1,05-08-2024 00:00,user_36
+Everything is under control,0,06-08-2024 00:00,user_24
+I'm under too much pressure lately,2,07-08-2024 00:00,user_35
+I feel a little bit stressed but still managing,1,08-08-2024 00:00,user_49
+Everything seems to be falling apart,2,09-08-2024 00:00,user_23
+I feel like I'm about to break down,2,10-08-2024 00:00,user_12
+I'm slightly worried about performance,1,11-08-2024 00:00,user_25
+I'm feeling calm and happy today,0,12-08-2024 00:00,user_49
+I get tired sometimes but I'm okay,1,13-08-2024 00:00,user_22
+I’m relaxed and stress-free,0,14-08-2024 00:00,user_49
+Everything is under control,0,15-08-2024 00:00,user_19
+My mood is great and I’m content,0,16-08-2024 00:00,user_28
+My workload is unbearable,2,17-08-2024 00:00,user_19
+I can manage stress most of the time,1,18-08-2024 00:00,user_5
+Everything is under control,0,19-08-2024 00:00,user_21
+I feel exhausted and drained all day,2,20-08-2024 00:00,user_16
+I feel like I'm about to break down,2,21-08-2024 00:00,user_42
+I'm feeling completely burned out,2,22-08-2024 00:00,user_5
+Everything feels overwhelming and I'm anxious,2,23-08-2024 00:00,user_47
+I'm in a good mental state,0,24-08-2024 00:00,user_44
+I'm extremely stressed about deadlines,2,25-08-2024 00:00,user_7
+Deadlines are close but I think I can make it,1,26-08-2024 00:00,user_42
+I'm managing a fair amount of stress,1,27-08-2024 00:00,user_2
+I’m positive and confident,0,28-08-2024 00:00,user_38
+I'm under too much pressure lately,2,29-08-2024 00:00,user_22
+I feel exhausted and drained all day,2,30-08-2024 00:00,user_25
+"Some days I feel under pressure, other days fine",1,31-08-2024 00:00,user_6
+I can't sleep because of constant stress,2,01-09-2024 00:00,user_44
+I'm managing a fair amount of stress,1,02-09-2024 00:00,user_26
+I'm handling tasks okay but it's challenging,1,03-09-2024 00:00,user_45
+I'm in a good mental state,0,04-09-2024 00:00,user_20
+Everything is under control,0,05-09-2024 00:00,user_39
+I can't focus because of anxiety,2,06-09-2024 00:00,user_49
+I'm feeling calm and happy today,0,07-09-2024 00:00,user_38
+I'm managing a fair amount of stress,1,08-09-2024 00:00,user_44
+I feel like I'm about to break down,2,09-09-2024 00:00,user_16
+I can manage stress most of the time,1,10-09-2024 00:00,user_36
+"Some days I feel under pressure, other days fine",1,11-09-2024 00:00,user_18
+I'm feeling calm and happy today,0,12-09-2024 00:00,user_14
+I'm feeling calm and happy today,0,13-09-2024 00:00,user_3
+I can't focus because of anxiety,2,14-09-2024 00:00,user_11
+I feel relaxed and in control,0,15-09-2024 00:00,user_38
+I can manage stress most of the time,1,16-09-2024 00:00,user_8
+Life feels smooth and easygoing,0,17-09-2024 00:00,user_26
+I feel a little bit stressed but still managing,1,18-09-2024 00:00,user_28
+Everything is under control,0,19-09-2024 00:00,user_36
+I'm extremely stressed about deadlines,2,20-09-2024 00:00,user_17
+I’m positive and confident,0,21-09-2024 00:00,user_20
+I'm handling tasks okay but it's challenging,1,22-09-2024 00:00,user_6
+I feel like I'm about to break down,2,23-09-2024 00:00,user_47
+I'm feeling completely burned out,2,24-09-2024 00:00,user_30
+I feel like I'm about to break down,2,25-09-2024 00:00,user_33
+Everything feels overwhelming and I'm anxious,2,26-09-2024 00:00,user_32
+I feel like I'm about to break down,2,27-09-2024 00:00,user_26
+I feel a bit anxious about work but not too bad,1,28-09-2024 00:00,user_27
+"Workload is moderate, but sometimes it feels tiring",1,29-09-2024 00:00,user_34
+I'm feeling calm and happy today,0,30-09-2024 00:00,user_21
+I feel energetic and joyful,0,01-10-2024 00:00,user_28
+I feel like I'm about to break down,2,02-10-2024 00:00,user_38
+I feel exhausted and drained all day,2,03-10-2024 00:00,user_37
+I'm feeling completely burned out,2,04-10-2024 00:00,user_10
+I can manage stress most of the time,1,05-10-2024 00:00,user_14
+I'm feeling calm and happy today,0,06-10-2024 00:00,user_45
+"Workload is moderate, but sometimes it feels tiring",1,07-10-2024 00:00,user_49
+Everything feels overwhelming and I'm anxious,2,08-10-2024 00:00,user_28
+My mood is great and I’m content,0,09-10-2024 00:00,user_26
+I feel a bit anxious about work but not too bad,1,10-10-2024 00:00,user_3
+"Workload is moderate, but sometimes it feels tiring",1,11-10-2024 00:00,user_44
+I get tired sometimes but I'm okay,1,12-10-2024 00:00,user_17
+My mood is great and I’m content,0,13-10-2024 00:00,user_15
+Everything feels overwhelming and I'm anxious,2,14-10-2024 00:00,user_11
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
